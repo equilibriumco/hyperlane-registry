@@ -5391,6 +5391,8 @@ midnightpreview:
   domainId: 1200
   gatewayUrls:
     - http: https://indexer.preview.midnight.network/api/v4/graphql
+  index:
+    from: 352153
   isTestnet: true
   midnightNetworkId: preview
   name: midnightpreview
@@ -7652,7 +7654,6 @@ sepolia:
   rpcUrls:
     - http: https://ethereum-sepolia.publicnode.com
     - http: https://gateway.tenderly.co/public/sepolia
-    - http: https://sepolia.drpc.org
     - http: https://1rpc.io/sepolia
 shibarium:
   availability:

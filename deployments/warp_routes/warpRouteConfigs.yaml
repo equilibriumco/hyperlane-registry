@@ -5516,6 +5516,31 @@ NEX/bsc:
       name: Nexus
       standard: EvmHypCollateral
       symbol: NEX
+NIGHT/midnightpreview-sepolia:
+  tokens:
+    - addressOrDenom: 2c079efae66620df1ddde501354f7b6e78e5aadd9af07b0f40e15a9efa0fcdba
+      chainName: midnightpreview
+      connections:
+        - token: ethereum|sepolia|0xF2FdF837b1BD2327E8Bbf75500182467CCdA6c4d
+      decimals: 6
+      igpTokenAddressOrDenom: 3bfa81921613025ed11c3b8416026cd87d84d3c7b2fefb4086916ae1fc416d49
+      logoURI: /deployments/warp_routes/NIGHT/logo.svg
+      name: NIGHT
+      scale: 1000000000000
+      standard: MidnightHypNative
+      symbol: NIGHT
+      tokenType: native
+    - addressOrDenom: "0xF2FdF837b1BD2327E8Bbf75500182467CCdA6c4d"
+      chainName: sepolia
+      connections:
+        - token: midnight|midnightpreview|2c079efae66620df1ddde501354f7b6e78e5aadd9af07b0f40e15a9efa0fcdba
+      decimals: 18
+      logoURI: /deployments/warp_routes/NIGHT/logo.svg
+      name: NIGHT
+      scale: 1
+      standard: EvmHypSynthetic
+      symbol: sNIGHT
+      tokenType: synthetic
 NTN/holesky-piccadilly:
   tokens:
     - addressOrDenom: "0xdF73856d44C1f7b3B14Fd0DaD8B0792fCf1c3f68"
