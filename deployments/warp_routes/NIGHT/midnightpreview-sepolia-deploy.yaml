@@ -1,0 +1,86 @@
+midnightpreview:
+  decimals: 6
+  destinationGas:
+    sepolia: "200000"
+  hook:
+    address: 2c079efae66620df1ddde501354f7b6e78e5aadd9af07b0f40e15a9efa0fcdba
+    type: merkleTreeHook
+  interchainSecurityModule:
+    address: 2c079efae66620df1ddde501354f7b6e78e5aadd9af07b0f40e15a9efa0fcdba
+    domains:
+      sepolia:
+        address: 2c079efae66620df1ddde501354f7b6e78e5aadd9af07b0f40e15a9efa0fcdba
+        threshold: 1
+        type: messageIdMultisigIsm
+        validatorPubkeys:
+          - "0xfbf4e50fe8a0a07d11322afceca1e582d87fc9596378597ea14ba393976c3b07\
+            86013854ae9356869020aca4df8f83e0b1d5d173063bec2e670fce11588e28c0"
+        validators:
+          - "0x3c659e0fe8d01b80d7828b421630085777346e7c"
+    owner: "0x13755d557fa08dea70f9cb4a7c35ca4112f6bc9ab952ed3c9ec1ef34942a694d"
+    type: domainRoutingIsm
+  mailbox: 2c079efae66620df1ddde501354f7b6e78e5aadd9af07b0f40e15a9efa0fcdba
+  name: NIGHT
+  owner: "0x0000000000000000000000000000000000000000000000000000000000000000"
+  remoteRouters:
+    sepolia:
+      address: "0x00000000000000000000000048da111ba37d23e60897c45a2493cd23f08e5a7d"
+  scale: 1000000000000
+  symbol: NIGHT
+  type: native
+sepolia:
+  contractVersion: 12.1.0
+  decimals: 18
+  destinationGas:
+    "1200": "200000"
+  hook:
+    address: "0xe6a90071F1CAbbFd6fa5C1F60E7eFa6441a26deC"
+    hooks:
+      - address: "0x4917a9746A7B6E0A57159cCb7F5a6744247f2d0d"
+        type: unknownHook
+      - address: "0x4B1f1a8B0b4D63B8d874Ea12D2efb9463DE2b7b1"
+        beneficiary: "0x35Fb055EDF771379170E47E2074606A95E90f5E6"
+        oracleConfig:
+          midnightpreview:
+            gasPrice: "1000000000"
+            tokenDecimals: 6
+            tokenExchangeRate: "10000000000"
+        oracleKey: "0x35Fb055EDF771379170E47E2074606A95E90f5E6"
+        overhead:
+          midnightpreview: 0
+        owner: "0x35Fb055EDF771379170E47E2074606A95E90f5E6"
+        type: interchainGasPaymaster
+      - address: "0x31681c963bE836b5C01aDacb9cB665A233688474"
+        owner: "0x35Fb055EDF771379170E47E2074606A95E90f5E6"
+        paused: false
+        type: pausableHook
+    type: aggregationHook
+  interchainSecurityModule:
+    address: "0x11a868Ed2243f7bD8d7a62Df2e2495cBf599a0c5"
+    modules:
+      - address: "0x9551c628711E1e32be83371B9425788C4e1E3a63"
+        threshold: 3
+        type: messageIdMultisigIsm
+        validators:
+          - "0x6C14A7cb84c21D5844c70B50fC4476621dE19511"
+          - "0x8A604ba9a85d9d0C0Ca2035923aB3bdce458EdD8"
+          - "0xcaCaBD2f0676EeF1034bC8d0685ab0297944f92f"
+          - "0xe0e3A97e6E9EcbfCF05AAD391d2f821d1e4ED4ec"
+      - address: "0xB916104BEdC9BF97C56d5e1868274E9735450CfB"
+        owner: "0x35Fb055EDF771379170E47E2074606A95E90f5E6"
+        paused: false
+        type: pausableIsm
+    threshold: 2
+    type: staticAggregationIsm
+  isNft: false
+  mailbox: "0xfFAEF09B3cd11D9b20d1a19bECca54EEC2884766"
+  name: NIGHT
+  owner: "0x35Fb055EDF771379170E47E2074606A95E90f5E6"
+  proxyAdmin:
+    address: "0x3Bd33B5130671C3b3e9FF37099FB73e803deab19"
+    owner: "0x35Fb055EDF771379170E47E2074606A95E90f5E6"
+  remoteRouters:
+    "1200":
+      address: "0x2c079efae66620df1ddde501354f7b6e78e5aadd9af07b0f40e15a9efa0fcdba"
+  symbol: sNIGHT
+  type: synthetic

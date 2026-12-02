@@ -13,6 +13,8 @@ displayName: Midnight Preview
 domainId: 1200
 gatewayUrls:
   - http: https://indexer.preview.midnight.network/api/v4/graphql
+index:
+  from: 352153
 isTestnet: true
 # Required by the SDK - signing throws without it - but optional in
 # schema.json, so nothing validates its presence.
