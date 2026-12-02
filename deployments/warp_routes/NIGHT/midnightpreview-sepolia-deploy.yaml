@@ -24,7 +24,7 @@ midnightpreview:
   owner: "0x0000000000000000000000000000000000000000000000000000000000000000"
   remoteRouters:
     sepolia:
-      address: "0x000000000000000000000000f2fdf837b1bd2327e8bbf75500182467ccda6c4d"
+      address: "0x00000000000000000000000048da111ba37d23e60897c45a2493cd23f08e5a7d"
   scale: 1000000000000
   symbol: NIGHT
   type: native
@@ -34,11 +34,11 @@ sepolia:
   destinationGas:
     "1200": "200000"
   hook:
-    address: "0x14dF07440f9fc9F4f263b31a710845bC184bF676"
+    address: "0xe6a90071F1CAbbFd6fa5C1F60E7eFa6441a26deC"
     hooks:
       - address: "0x4917a9746A7B6E0A57159cCb7F5a6744247f2d0d"
         type: unknownHook
-      - address: "0x356Be4deF7442480362F55f60aF438686864D547"
+      - address: "0x4B1f1a8B0b4D63B8d874Ea12D2efb9463DE2b7b1"
         beneficiary: "0x35Fb055EDF771379170E47E2074606A95E90f5E6"
         oracleConfig:
           midnightpreview:
@@ -50,13 +50,13 @@ sepolia:
           midnightpreview: 0
         owner: "0x35Fb055EDF771379170E47E2074606A95E90f5E6"
         type: interchainGasPaymaster
-      - address: "0xD0BcBBF871a1e30e006253e7B1E767b5bBC82F2b"
+      - address: "0x31681c963bE836b5C01aDacb9cB665A233688474"
         owner: "0x35Fb055EDF771379170E47E2074606A95E90f5E6"
         paused: false
         type: pausableHook
     type: aggregationHook
   interchainSecurityModule:
-    address: "0x7cdf1c60137eBeEEB8db60f72A7CdB382ce1c2Ab"
+    address: "0x11a868Ed2243f7bD8d7a62Df2e2495cBf599a0c5"
     modules:
       - address: "0x9551c628711E1e32be83371B9425788C4e1E3a63"
         threshold: 3
@@ -66,7 +66,7 @@ sepolia:
           - "0x8A604ba9a85d9d0C0Ca2035923aB3bdce458EdD8"
           - "0xcaCaBD2f0676EeF1034bC8d0685ab0297944f92f"
           - "0xe0e3A97e6E9EcbfCF05AAD391d2f821d1e4ED4ec"
-      - address: "0xcD77Dd87296FE83dfCAa1FD48C9E05D4D14B0d5e"
+      - address: "0xB916104BEdC9BF97C56d5e1868274E9735450CfB"
         owner: "0x35Fb055EDF771379170E47E2074606A95E90f5E6"
         paused: false
         type: pausableIsm
@@ -77,7 +77,7 @@ sepolia:
   name: NIGHT
   owner: "0x35Fb055EDF771379170E47E2074606A95E90f5E6"
   proxyAdmin:
-    address: "0x6e01D1fad5Ed22eaa308813Eda66B1EB6Fc4e9B7"
+    address: "0x3Bd33B5130671C3b3e9FF37099FB73e803deab19"
     owner: "0x35Fb055EDF771379170E47E2074606A95E90f5E6"
   remoteRouters:
     "1200":

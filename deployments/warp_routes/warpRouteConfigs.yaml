@@ -5521,7 +5521,7 @@ NIGHT/midnightpreview-sepolia:
     - addressOrDenom: 2c079efae66620df1ddde501354f7b6e78e5aadd9af07b0f40e15a9efa0fcdba
       chainName: midnightpreview
       connections:
-        - token: ethereum|sepolia|0xF2FdF837b1BD2327E8Bbf75500182467CCdA6c4d
+        - token: ethereum|sepolia|0x48Da111ba37d23E60897C45A2493Cd23F08e5A7d
       decimals: 6
       igpTokenAddressOrDenom: 3bfa81921613025ed11c3b8416026cd87d84d3c7b2fefb4086916ae1fc416d49
       logoURI: /deployments/warp_routes/NIGHT/logo.svg
@@ -5530,7 +5530,7 @@ NIGHT/midnightpreview-sepolia:
       standard: MidnightHypNative
       symbol: NIGHT
       tokenType: native
-    - addressOrDenom: "0xF2FdF837b1BD2327E8Bbf75500182467CCdA6c4d"
+    - addressOrDenom: "0x48Da111ba37d23E60897C45A2493Cd23F08e5A7d"
       chainName: sepolia
       connections:
         - token: midnight|midnightpreview|2c079efae66620df1ddde501354f7b6e78e5aadd9af07b0f40e15a9efa0fcdba
