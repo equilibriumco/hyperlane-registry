@@ -1,21 +1,21 @@
 # yaml-language-server: $schema=../schema.json
 tokens:
-  - addressOrDenom: 2c079efae66620df1ddde501354f7b6e78e5aadd9af07b0f40e15a9efa0fcdba
-    chainName: midnightpreview
+  - addressOrDenom: 88c783a3e91e9add6a4f275c8290adb8057e9fc38207d8c7f09581802e1daef6
+    chainName: midnightpreprod
     connections:
-      - token: ethereum|sepolia|0x48Da111ba37d23E60897C45A2493Cd23F08e5A7d
+      - token: ethereum|sepolia|0x445A718C9E7E2d3Cd079ff1788d883940AAeE8e2
     decimals: 6
-    igpTokenAddressOrDenom: 3bfa81921613025ed11c3b8416026cd87d84d3c7b2fefb4086916ae1fc416d49
+    igpTokenAddressOrDenom: 891ddd1c5cb915df1f7cb80674deefd84e4b093a773765dd788a6c2ff088f876
     logoURI: /deployments/warp_routes/NIGHT/logo.svg
     name: NIGHT
     scale: 1000000000000
     standard: MidnightHypNative
     symbol: NIGHT
     tokenType: native
-  - addressOrDenom: "0x48Da111ba37d23E60897C45A2493Cd23F08e5A7d"
+  - addressOrDenom: "0x445A718C9E7E2d3Cd079ff1788d883940AAeE8e2"
     chainName: sepolia
     connections:
-      - token: midnight|midnightpreview|2c079efae66620df1ddde501354f7b6e78e5aadd9af07b0f40e15a9efa0fcdba
+      - token: midnight|midnightpreprod|88c783a3e91e9add6a4f275c8290adb8057e9fc38207d8c7f09581802e1daef6
     decimals: 18
     logoURI: /deployments/warp_routes/NIGHT/logo.svg
     name: NIGHT

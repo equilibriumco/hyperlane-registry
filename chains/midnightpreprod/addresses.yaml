@@ -1,0 +1,15 @@
+domainRoutingIsmFactory: 88c783a3e91e9add6a4f275c8290adb8057e9fc38207d8c7f09581802e1daef6
+incrementalDomainRoutingIsmFactory: ""
+interchainAccountRouter: ""
+interchainGasPaymaster: 891ddd1c5cb915df1f7cb80674deefd84e4b093a773765dd788a6c2ff088f876
+mailbox: 88c783a3e91e9add6a4f275c8290adb8057e9fc38207d8c7f09581802e1daef6
+merkleTreeHook: 88c783a3e91e9add6a4f275c8290adb8057e9fc38207d8c7f09581802e1daef6
+proxyAdmin: ""
+staticAggregationHookFactory: ""
+staticAggregationIsmFactory: ""
+staticMerkleRootMultisigIsmFactory: ""
+staticMerkleRootWeightedMultisigIsmFactory: ""
+staticMessageIdMultisigIsmFactory: ""
+staticMessageIdWeightedMultisigIsmFactory: ""
+testRecipient: ""
+validatorAnnounce: 0c96a1e9920788284dffe2e7a7e9ab26ec9a279d6ee383e23b0c92c8f7ffe65f

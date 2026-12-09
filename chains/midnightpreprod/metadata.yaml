@@ -11,13 +11,15 @@ deployer:
   url: https://equilibrium.co
 displayName: Midnight Preprod
 domainId: 1201
-# Blockfrost serves preprod's node and indexer, and both need a Blockfrost
-# project token added as `?project_id=<token>`. The token is never written
-# here: the agents take the full URLs from HYP_CHAINS_MIDNIGHTPREPROD_CUSTOMRPCURLS
-# and HYP_CHAINS_MIDNIGHTPREPROD_CUSTOMGATEWAYURLS, the CLI from a local
-# registry given after this one.
+# Preprod's node and indexer both need the provider's token added as
+# `?project_id=<token>`. The token is never written here: the agents take the
+# full URLs from HYP_CHAINS_MIDNIGHTPREPROD_CUSTOMRPCURLS and
+# HYP_CHAINS_MIDNIGHTPREPROD_CUSTOMGATEWAYURLS, the CLI from a local registry
+# given after this one.
 gatewayUrls:
   - http: https://midnight-preprod.blockfrost.io/api/v0
+index:
+  from: 3763159
 isTestnet: true
 # Required by the SDK - signing throws without it - but optional in
 # schema.json, so nothing validates its presence.
