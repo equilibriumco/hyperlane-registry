@@ -3140,13 +3140,13 @@ metis:
   testRecipient: "0x2c61Cda929e4e2174cb10cd8e2724A9ceaD62E67"
   timelockController: "0x0000000000000000000000000000000000000000"
   validatorAnnounce: "0x062200d92dF6bB7bA89Ce4D6800110450f94784e"
-midnightpreview:
-  domainRoutingIsmFactory: 2c079efae66620df1ddde501354f7b6e78e5aadd9af07b0f40e15a9efa0fcdba
+midnightpreprod:
+  domainRoutingIsmFactory: 88c783a3e91e9add6a4f275c8290adb8057e9fc38207d8c7f09581802e1daef6
   incrementalDomainRoutingIsmFactory: ""
   interchainAccountRouter: ""
-  interchainGasPaymaster: 3bfa81921613025ed11c3b8416026cd87d84d3c7b2fefb4086916ae1fc416d49
-  mailbox: 2c079efae66620df1ddde501354f7b6e78e5aadd9af07b0f40e15a9efa0fcdba
-  merkleTreeHook: 2c079efae66620df1ddde501354f7b6e78e5aadd9af07b0f40e15a9efa0fcdba
+  interchainGasPaymaster: 891ddd1c5cb915df1f7cb80674deefd84e4b093a773765dd788a6c2ff088f876
+  mailbox: 88c783a3e91e9add6a4f275c8290adb8057e9fc38207d8c7f09581802e1daef6
+  merkleTreeHook: 88c783a3e91e9add6a4f275c8290adb8057e9fc38207d8c7f09581802e1daef6
   proxyAdmin: ""
   staticAggregationHookFactory: ""
   staticAggregationIsmFactory: ""
@@ -3155,7 +3155,7 @@ midnightpreview:
   staticMessageIdMultisigIsmFactory: ""
   staticMessageIdWeightedMultisigIsmFactory: ""
   testRecipient: ""
-  validatorAnnounce: 1faf29a690b457dc97c8e1d54452de0dc8bc6573985dfd464a5f667907c4ea11
+  validatorAnnounce: 0c96a1e9920788284dffe2e7a7e9ab26ec9a279d6ee383e23b0c92c8f7ffe65f
 milkyway:
   interchainGasPaymaster: "0x726f757465725f706f73745f6469737061746368000000040000000000000000"
   interchainSecurityModule: "0x726f757465725f69736d00000000000000000000000000010000000000000000"
@@ -4501,7 +4501,7 @@ sepolia:
   domainRoutingIsmFactory: "0x3F100cBBE5FD5466BdB4B3a15Ac226957e7965Ad"
   fallbackRoutingHook: "0x17Dc724B7a2F09141C13b8AC33B396073785c2BC"
   incrementalDomainRoutingIsmFactory: "0x99B3bf141D5C968D50067E66A77Fd2059d7E4b2B"
-  interchainGasPaymaster: "0x4B1f1a8B0b4D63B8d874Ea12D2efb9463DE2b7b1"
+  interchainGasPaymaster: "0xd4183Bd0Ad9e72D721Cb60Aa6379e44ECC563F92"
   interchainSecurityModule: "0x115F9F1651B68E719a60C4E3E8c01a761171608C"
   mailbox: "0xfFAEF09B3cd11D9b20d1a19bECca54EEC2884766"
   merkleTreeHook: "0x4917a9746A7B6E0A57159cCb7F5a6744247f2d0d"

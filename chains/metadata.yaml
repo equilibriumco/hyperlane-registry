@@ -5378,24 +5378,24 @@ mevmdevnet:
   protocol: ethereum
   rpcUrls:
     - http: https://mevm.devnet.imola.movementlabs.xyz
-midnightpreview:
+midnightpreprod:
   blocks:
     confirmations: 0
     estimateBlockTime: 6
     reorgPeriod: 1
-  chainId: 1200
+  chainId: 1201
   deployer:
     name: Equilibrium
     url: https://equilibrium.co
-  displayName: Midnight Preview
-  domainId: 1200
+  displayName: Midnight Preprod
+  domainId: 1201
   gatewayUrls:
-    - http: https://indexer.preview.midnight.network/api/v4/graphql
+    - http: https://midnight-preprod.blockfrost.io/api/v0
   index:
-    from: 352153
+    from: 3763159
   isTestnet: true
-  midnightNetworkId: preview
-  name: midnightpreview
+  midnightNetworkId: preprod
+  name: midnightpreprod
   nativeToken:
     decimals: 6
     denom: night
@@ -5403,7 +5403,7 @@ midnightpreview:
     symbol: NIGHT
   protocol: midnight
   rpcUrls:
-    - http: https://rpc.preview.midnight.network
+    - http: https://rpc.midnight-preprod.blockfrost.io
   technicalStack: polkadotsubstrate
 milkyway:
   availability:

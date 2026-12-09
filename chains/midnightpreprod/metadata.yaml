@@ -5,21 +5,26 @@ blocks:
   reorgPeriod: 1
 # Midnight has no EVM chain id, so this is a chosen value, kept equal to the
 # domain id.
-chainId: 1200
+chainId: 1201
 deployer:
   name: Equilibrium
   url: https://equilibrium.co
-displayName: Midnight Preview
-domainId: 1200
+displayName: Midnight Preprod
+domainId: 1201
+# Preprod's node and indexer both need the provider's token added as
+# `?project_id=<token>`. The token is never written here: the agents take the
+# full URLs from HYP_CHAINS_MIDNIGHTPREPROD_CUSTOMRPCURLS and
+# HYP_CHAINS_MIDNIGHTPREPROD_CUSTOMGATEWAYURLS, the CLI from a local registry
+# given after this one.
 gatewayUrls:
-  - http: https://indexer.preview.midnight.network/api/v4/graphql
+  - http: https://midnight-preprod.blockfrost.io/api/v0
 index:
-  from: 352153
+  from: 3763159
 isTestnet: true
 # Required by the SDK - signing throws without it - but optional in
 # schema.json, so nothing validates its presence.
-midnightNetworkId: preview
-name: midnightpreview
+midnightNetworkId: preprod
+name: midnightpreprod
 nativeToken:
   decimals: 6
   denom: night
@@ -29,5 +34,5 @@ protocol: midnight
 # The node. The CLI submits through it and the validators check the indexer's
 # copy of night's state against it; every other read goes to gatewayUrls above.
 rpcUrls:
-  - http: https://rpc.preview.midnight.network
+  - http: https://rpc.midnight-preprod.blockfrost.io
 technicalStack: polkadotsubstrate
